@@ -1,0 +1,148 @@
+:root {
+    --background: 220 20% 8%;
+    --foreground: 210 15% 95%;
+    --card: 220 18% 12%;
+    --card-foreground: 210 15% 95%;
+    --primary: 220 25% 15%;
+    --primary-foreground: 210 15% 95%;
+    --secondary: 215 20% 25%;
+    --secondary-foreground: 210 15% 95%;
+    --muted: 215 18% 18%;
+    --muted-foreground: 210 12% 65%;
+    --accent: 215 20% 22%;
+    --accent-foreground: 210 15% 95%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 15% 95%;
+    --border: 215 15% 25%;
+    --input: 215 15% 20%;
+    --ring: 142 76% 56%;
+    --tech-green: 142 76% 56%;
+    --gold-accent: 45 85% 65%;
+    --shadow-dark: 220 20% 5%;
+    --gradient-hero: linear-gradient(135deg, hsl(var(--background)), hsl(var(--primary)));
+    --gradient-tech: linear-gradient(90deg, hsl(var(--tech-green) / .1), hsl(var(--gold-accent) / .1));
+    --gradient-card: linear-gradient(145deg, hsl(var(--card)), hsl(var(--accent)));
+    --shadow-glow: 0 0 40px hsl(var(--tech-green) / .2);
+    --shadow-elevated: 0 25px 50px -12px hsl(var(--shadow-dark) / .8);
+    --shadow-tech: 0 0 20px hsl(var(--tech-green) / .3);
+    --radius: .75rem;
+  }
+  
+  * {
+    border-color: hsl(var(--border));
+  }
+  
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  .btn-hero {
+    position: relative;
+    overflow: hidden;
+    background-color: hsl(var(--tech-green) / .9);
+    color: hsl(var(--background));
+    box-shadow: var(--shadow-tech);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  .btn-hero:hover {
+    transform: scale(1.05);
+    background-color: hsl(var(--tech-green));
+    box-shadow: var(--shadow-glow);
+  }
+  
+  .btn-secondary-hero {
+    position: relative;
+    overflow: hidden;
+    border: 2px solid hsl(var(--gold-accent) / .5);
+    color: hsl(var(--gold-accent));
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  .btn-secondary-hero:hover {
+    background-color: hsl(var(--gold-accent) / .1);
+  }
+  
+  .tech-glow {
+    box-shadow: 0 0 20px hsl(var(--tech-green) / .3);
+  }
+  
+  .gold-glow {
+    box-shadow: 0 0 15px hsl(var(--gold-accent) / .3);
+  }
+  
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+  
+  .gradient-tech {
+    background: var(--gradient-tech);
+  }
+  
+  .gradient-card {
+    background: var(--gradient-card);
+  }
+  
+  .animate-pulse {
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+  
+  @keyframes pulse {
+    0%, 100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: .5;
+    }
+  }
+  
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-20px);
+    }
+  }
+  
+  .animate-fade-in {
+    animation: fadeIn 1s ease-in-out;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .text-gradient {
+    background: linear-gradient(135deg, hsl(var(--tech-green)), hsl(var(--gold-accent)));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .card-hover {
+    transition: all 0.3s ease;
+  }
+  
+  .card-hover:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-elevated);
+  }
+  
